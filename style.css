@@ -1,0 +1,535 @@
+/* =========================
+   00 - FONT REGISTRATION
+   ========================= */
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('assets/fonts/Manrope-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* =========================
+   01 - GLOBAL VARIABLES
+   ========================= */
+
+:root {
+
+    /* Section Background Colours */
+    --about-color: #193D34;
+    --skills-color: #223B4A;
+    --projects-color: #392F49;
+    --contact-color: #643E40;
+
+    /* Typography */
+    --text-color: #E6E9DF;
+    --font-primary: 'Manrope', sans-serif;
+
+    /* Navigation Colours */
+
+    --about-nav-color: #101F1B;
+    --about-accent-color: #91C4A9;
+
+    --skills-nav-color: #142630;
+    --skills-accent-color: #91B6C8;
+
+    --projects-nav-color: #241D30;
+    --projects-accent-color: #B8A7D1;
+
+    --contact-nav-color: #402729;
+    --contact-accent-color: #D3A5A7;
+
+    /* Layout Dimensions */
+    --nav-height: 64px;
+    --section-fade: 150px;
+}
+
+
+/* =========================
+   02 - GLOBAL STYLING
+   ========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: var(--text-color);
+    font-family: var(--font-primary);
+}
+
+html {
+    scroll-padding-top: var(--nav-height);
+    scroll-behavior: smooth;
+
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+    
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+
+/* =========================
+   03 - QUICK NAV TAB
+   ========================= */
+
+header {
+    --nav-background: var(--about-nav-color);
+    --nav-accent: var(--about-accent-color);
+
+    background-color: var(--nav-background);
+    border-bottom: 1px solid var(--nav-accent);
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    transition: background-color 350ms, border-color 350ms;
+}
+
+    header[data-section="skills"] {
+    --nav-background: var(--skills-nav-color);
+    --nav-accent: var(--skills-accent-color);
+}
+
+    header[data-section="projects"] {
+    --nav-background: var(--projects-nav-color);
+    --nav-accent: var(--projects-accent-color);
+}
+
+    header[data-section="contact"] {
+    --nav-background: var(--contact-nav-color);
+    --nav-accent: var(--contact-accent-color);
+
+}
+
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: var(--nav-height);
+    padding: 0 48px;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+}
+
+header nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+header .home-link {
+    color: var(--nav-accent);
+    font-weight: 800;
+
+    transition: color 350ms;
+}
+
+
+/* =========================
+   04 - VERTICAL SECTION LAYOUT
+   ========================= */
+
+section {
+    min-height: 100vh;
+    padding: 48px 48px 48px 80px;
+}
+
+
+/* =========================
+   05 - VERTICAL SECTION COLOURS
+   ========================= */
+
+#about {
+    background-color: var(--about-color);
+
+    background-image: linear-gradient(
+        to bottom,
+        var(--about-color) calc(100% - var(--section-fade)),
+        var(--skills-color) 100%
+    );
+}
+
+#skills {
+    background-color: var(--skills-color);
+
+    background-image: linear-gradient(
+        to bottom,
+        var(--skills-color) calc(100% - var(--section-fade)),
+        var(--projects-color) 100%
+    );
+}
+
+#projects {
+    background-color: var(--projects-color);
+
+    background-image: linear-gradient(
+        to bottom,
+        var(--projects-color) calc(100% - var(--section-fade)),
+        var(--contact-color) 100%
+    );
+}
+
+#contact {
+    background-color: var(--contact-color);
+}
+
+
+/* =========================
+   06 - VERTICAL NAVIGATION
+   ========================= */
+
+.vertical-nav {
+    position: fixed;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    height: 50vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    z-index: 90;
+}
+
+.vertical-nav a {
+    position: relative;
+
+    width: 36px;
+    height: 36px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+    z-index: 1;
+}
+    .vertical-nav a::before {
+    content: "";
+
+    width: 14px;
+    height: 14px;
+
+    box-sizing: border-box;
+    border: 2px solid var(--indicator-color, var(--text-color));
+    border-radius: 50%;
+
+    background-color: var(--indicator-background, var(--about-nav-color));
+}
+
+.vertical-nav::before,
+.vertical-nav::after {
+    content: "";
+
+    position: absolute;
+    top: 18px;
+    bottom: 18px;
+    left: 50%;
+
+    width: 2px;
+
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.vertical-nav::before {
+    background-color: var(--indicator-color, var(--text-color));
+    opacity: 0.25;
+}
+
+.vertical-nav::after {
+    background-color: var(--indicator-color, var(--text-color));
+
+    transform: translateX(-50%)
+        scaleY(var(--scroll-progress, 0));
+
+    transform-origin: top;
+}
+
+.vertical-nav a.is-reached::before {
+    background-color: var(--indicator-color, var(--text-color));
+}
+
+.vertical-nav a[aria-current="location"]::before {
+    outline: 1px solid var(--indicator-color, var(--text-color));
+    outline-offset: 4px;
+}
+
+
+/* =========================
+   07 - CONTENT FRAMES
+   ========================= */
+
+.content-frame {
+    position: relative;
+
+    width: 100%;
+    max-width: 1440px;
+    min-height: 60vh;
+
+    margin: 0 auto;
+    padding: 48px;
+
+    border: 1px solid var(--frame-accent);
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+#about {
+    --frame-accent: var(--about-accent-color);
+    --frame-background: var(--about-nav-color);
+}
+
+#skills {
+    --frame-accent: var(--skills-accent-color);
+    --frame-background: var(--skills-nav-color);
+}
+
+#projects {
+    --frame-accent: var(--projects-accent-color);
+    --frame-background: var(--projects-nav-color);
+}
+
+#contact {
+    --frame-accent: var(--contact-accent-color);
+    --frame-background: var(--contact-nav-color);
+}
+
+
+/* =========================
+   08 - HORIZONTAL NAVIGATION
+   ========================= */
+
+.panel-nav {
+    position: relative;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    max-width: 1440px;
+
+    margin: 24px auto 0;
+}
+
+.panel-nav button {
+    position: relative;
+
+    width: 40px;
+    height: 40px;
+
+    display: grid;
+    place-items: center;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    z-index: 1;
+}
+
+.panel-nav button::before {
+    content: "";
+
+    width: 14px;
+    height: 14px;
+
+    box-sizing: border-box;
+    border: 2px solid var(--frame-accent);
+    border-radius: 50%;
+
+    background-color: var(--frame-background);
+}
+
+.panel-nav::before,
+.panel-nav::after {
+    content: "";
+
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    top: 50%;
+
+    height: 2px;
+
+    background-color: var(--frame-accent);
+    pointer-events: none;
+}
+
+.panel-nav::before {
+    opacity: 0.25;
+}
+
+.panel-nav::after {
+    transform: scaleX(var(--panel-progress, 0));
+    transform-origin: left;
+
+    transition: transform 250ms;
+}
+
+.panel-nav button.is-reached::before {
+    background-color: var(--frame-accent);
+}
+
+.panel-nav button.is-active::before {
+    outline: 1px solid var(--frame-accent);
+    outline-offset: 4px;
+}
+
+.panel-nav button:focus-visible {
+    outline: 2px solid var(--frame-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .panel-nav::after {
+        transition: none;
+    }
+}
+
+/* =========================
+   09 - HORIZONTAL TABS
+   ========================= */
+
+.panel-tabs {
+    display: flex;
+    flex-wrap: wrap;
+
+    width: 100%;
+    margin-bottom: 24px;
+
+    border-bottom: 1px solid var(--frame-accent);
+}
+
+.panel-tabs button {
+    flex: 1;
+
+    padding: 12px 20px;
+
+    background-color: transparent;
+    color: var(--text-color);
+
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 500;
+
+    border: none;
+    border-bottom: 2px solid transparent;
+
+    cursor: pointer;
+}
+
+.panel-tabs button:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.panel-tabs button.is-active {
+    background-color: var(--frame-background);
+    border-bottom-color: var(--frame-accent);
+    font-weight: 700;
+}
+
+.panel-tabs button:focus-visible {
+    outline: 2px solid var(--frame-accent);
+}
+
+/* =========================
+   10 - PANEL TRANSITIONS
+   ========================= */
+
+.content-panel:not([hidden]) {
+    animation: panelFade 200ms ease-out;
+}
+
+@keyframes panelFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .content-panel:not([hidden]) {
+        animation: none;
+    }
+}
+
+/* =========================
+   11 - GEOMETRIC ROOT SYSTEM
+   ========================= */
+
+.frame-roots {
+    position: absolute;
+
+    width: min(360px, 48%);
+    height: auto;
+
+    overflow: visible;
+    pointer-events: none;
+
+    fill: none;
+    stroke: var(--frame-accent);
+    stroke-width: 1.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    opacity: 0.8;
+}
+
+.root-top {
+    top: 0;
+    left: 0;
+}
+
+.root-bottom {
+    bottom: 0;
+    right: 0;
+
+    transform: rotate(180deg);
+}
+
+.root-stage path {
+    stroke-dasharray: 1 1;
+    stroke-dashoffset: 1;
+
+    transition: stroke-dashoffset 500ms ease;
+}
+
+.root-stage.is-grown path {
+    stroke-dashoffset: 0;
+}
+
+.root-stage circle {
+    opacity: 0;
+    transition: opacity 300ms;
+}
+
+.root-stage.is-grown circle {
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .root-stage path,
+    .root-stage circle {
+        transition: none;
+    }
+}

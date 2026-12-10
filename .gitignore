@@ -1,0 +1,10 @@
+# Visual Studio temporary files
+.vs/
+
+# User-specific settings
+*.user
+*.suo
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
