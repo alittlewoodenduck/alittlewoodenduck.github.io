@@ -1665,3 +1665,190 @@ section {
         padding: 16px;
     }
 }
+
+/* =========================
+   23 - TEXT-ONLY PROJECT CARDS
+   ========================= */
+
+.project-card--text-only {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+}
+
+.project-card--text-only .project-copy {
+    width: 100%;
+}
+
+.project-card--text-only .project-copy > p:not(.project-meta),
+.project-card--text-only .project-goals {
+    max-width: 76ch;
+}
+
+/* =========================
+   23 - BACKGROUND NETWORK
+   ========================= */
+
+body {
+    position: relative;
+}
+
+#background-network {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+    overflow: hidden;
+
+    z-index: 1;
+}
+
+#background-network svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.page-network-group {
+    opacity: 0.85;
+}
+
+/* Main dark fracture underneath */
+
+/* Base line appearance */
+
+.page-network-crack,
+.page-network-glow,
+.page-network-line {
+    fill: none;
+    stroke-linejoin: round;
+}
+
+.page-network-crack,
+.page-network-glow {
+    stroke-linecap: round;
+}
+
+.page-network-line {
+    stroke-linecap: round;
+}
+
+/* Shared colours */
+
+.page-network-crack {
+    stroke: rgba(0, 0, 0, 0.10);
+}
+
+.page-network-glow {
+    stroke: rgba(255, 255, 255, 0.15);
+    filter: url(#page-network-glow);
+}
+
+.page-network-line {
+    stroke: rgba(225, 235, 255, 0.35);
+}
+
+/* Main root */
+
+.page-network-main.page-network-crack {
+    stroke-width: 7;
+}
+
+.page-network-main.page-network-glow {
+    stroke-width: 2.6;
+}
+
+.page-network-main.page-network-line {
+    stroke-width: 1.35;
+}
+
+/* Secondary roots */
+
+.page-network-secondary.page-network-crack {
+    stroke-width: 5.2;
+}
+
+.page-network-secondary.page-network-glow {
+    stroke-width: 2;
+}
+
+.page-network-secondary.page-network-line {
+    stroke-width: 1.05;
+}
+
+/* Tertiary roots */
+
+.page-network-tertiary.page-network-crack {
+    stroke-width: 3.8;
+}
+
+.page-network-tertiary.page-network-glow {
+    stroke-width: 1.5;
+}
+
+.page-network-tertiary.page-network-line {
+    stroke-width: 0.8;
+}
+
+/* Nodes */
+
+.page-network-node-outer {
+    fill: none;
+
+    stroke: rgba(225, 235, 255, 0.22);
+    stroke-width: 1.1;
+}
+
+.page-network-node-inner {
+    fill: none;
+
+    stroke: rgba(225, 235, 255, 0.14);
+    stroke-width: 1;
+}
+
+.page-network-node-core {
+    fill: rgba(255, 255, 255, 0.12);
+}
+
+/* Keep content above the background */
+
+.content-frame,
+.panel-nav,
+.reel-controls {
+    position: relative;
+    z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page-network-group {
+        opacity: 0.22;
+    }
+}
+
+* Prevent circuitry from appearing behind text */
+
+#highlights .content-frame {
+    background-color: #16362E;
+}
+
+#projects .content-frame {
+    background-color: #1E3441;
+}
+
+#skills .content-frame {
+    background-color: #32293F;
+}
+
+#about .content-frame {
+    background-color: #583638;
+}
+
+#contact .content-frame {
+    background-color: #62452D;
+}
+
+/* Clean connections to terminal nodes */
+
+.page-network-secondary,
+.page-network-tertiary {
+    stroke-linecap: butt;
+}
