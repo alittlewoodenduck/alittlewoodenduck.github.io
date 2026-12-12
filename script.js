@@ -660,7 +660,46 @@ function initialiseProjectNavigation() {
             queued = true;
             requestAnimationFrame(() => { queued = false; refresh(); });
         }, { passive: true });
+        // Each prototype has its own information tabs.
+        cards.forEach(card => initialiseProjectDetailTabs(card, refresh));
         projectControllers.set(panel, { goTo, refresh });
+    });
+}
+
+// Accessible, independent tabs for the five assignment prototypes.
+function initialiseProjectDetailTabs(card, refresh) {
+    const tablist = card.querySelector(".project-detail-tabs");
+    if (!tablist) return;
+
+    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute("aria-controls")));
+
+    function selectTab(index, moveFocus = false) {
+        tabs.forEach((tab, i) => {
+            const selected = i === index;
+            tab.classList.toggle("is-active", selected);
+            tab.setAttribute("aria-selected", String(selected));
+            tab.tabIndex = selected ? 0 : -1;
+            panels[i].hidden = !selected;
+        });
+        if (moveFocus) tabs[index].focus({ preventScroll: true });
+        requestAnimationFrame(refresh);
+    }
+
+    tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => selectTab(index));
+        tab.addEventListener("keydown", event => {
+            let next;
+            switch (event.key) {
+                case "ArrowRight": next = (index + 1) % tabs.length; break;
+                case "ArrowLeft": next = (index - 1 + tabs.length) % tabs.length; break;
+                case "Home": next = 0; break;
+                case "End": next = tabs.length - 1; break;
+                default: return;
+            }
+            event.preventDefault();
+            selectTab(next, true);
+        });
     });
 }
 

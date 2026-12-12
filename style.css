@@ -48,8 +48,8 @@
     /* Layout Dimensions */
     --nav-height: 64px;
     --section-fade: 150px;
-    --frame-max-width: 1640px;
-    --frame-min-height: 70vh;
+    --frame-max-width: 1968px;
+    --frame-min-height: 80vh;
 }
 
 
@@ -161,7 +161,7 @@ header .home-link {
 
 section {
     min-height: 100vh;
-    padding: 48px 48px 48px 80px;
+    padding: 24px 32px 24px 64px;
 }
 
 
@@ -1033,13 +1033,13 @@ section {
     border-bottom: 1px solid var(--frame-accent);
 }
 .project-copy h4 {
-    font-size: 16px;
-    margin-top: 18px;
-    margin-bottom: 6px;
+    font-size: 15px;
+    margin-top: 12px;
+    margin-bottom: 4px;
 }
 .project-copy p, .project-goals {
-    font-size: 15px;
-    line-height: 1.65;
+    font-size: 14.75px;
+    line-height: 1.6;
 }
 .project-todo { color: #D4E1E5; font-style: italic; }
 .project-copy .skill-tags { justify-content: flex-start; }
@@ -1063,6 +1063,60 @@ section {
 .project-goals { padding-left: 20px; }
 .project-goals li + li { margin-top: 8px; }
 
+
+/* Project title and compact software / portfolio icons */
+.project-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--frame-accent);
+}
+.project-copy .project-header h3 {
+    margin-bottom: 0;
+    min-width: 0;
+}
+.project-icons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 12px;
+    min-width: 0;
+    max-width: 100%;
+    margin-left: auto;
+}
+.project-icon-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-left: 10px;
+    border-left: 1px solid var(--frame-accent);
+}
+.project-format {
+    color: #C6DFE9;
+    font-size: 14px;
+}
+.project-icons img {
+    display: block;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+.project-icons a {
+    display: block;
+    padding: 4px;
+}
+.project-icons a:hover {
+    opacity: 0.65;
+}
+.project-icons a:focus-visible {
+    outline: 2px solid var(--frame-accent);
+    outline-offset: 2px;
+}
 
 /* =========================
    17 - PROJECT INDEX AND PROGRESS DOTS
@@ -1824,7 +1878,7 @@ body {
     }
 }
 
-* Prevent circuitry from appearing behind text */
+/* Prevent circuitry from appearing behind text */
 
 #highlights .content-frame {
     background-color: #16362E;
@@ -1851,4 +1905,237 @@ body {
 .page-network-secondary,
 .page-network-tertiary {
     stroke-linecap: butt;
+}
+
+/* =========================
+   24 - TECHNICAL SKILL ICONS
+   ========================= */
+
+/* White Unity mark for the dark project and skills backgrounds. */
+.project-icons img[src="assets/icons/unity.svg"],
+.technical-icon-grid img[src="assets/icons/unity.svg"] {
+    filter: brightness(0) invert(1);
+}
+
+.technical-icon-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 12px;
+}
+
+.technical-icon-grid li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.technical-icon-grid img {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.technical-capabilities {
+    border-top: 1px solid var(--frame-accent);
+    margin-top: 18px;
+    padding-top: 14px;
+}
+
+@media (max-width: 560px) {
+    .technical-icon-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px 8px;
+    }
+    .technical-icon-grid img {
+        width: 40px;
+        height: 40px;
+    }
+    .technical-icon-grid li { font-size: 13px; }
+    .project-icons { gap: 8px; }
+    .project-icons img { width: 28px; height: 28px; }
+}
+
+
+/* =========================
+   26 - PROTOTYPE INFORMATION TABS
+   ========================= */
+
+.project-card--prototype {
+    align-content: start;
+}
+
+.project-detail-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 16px;
+    border-bottom: 1px solid var(--frame-accent);
+    flex-shrink: 0;
+}
+
+.project-detail-tabs button {
+    min-width: 0;
+    padding: 10px 8px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color);
+    background: transparent;
+    border: 1px solid transparent;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+}
+
+.project-detail-tabs button:hover {
+    background: rgba(145, 182, 200, 0.10);
+}
+
+.project-detail-tabs button.is-active {
+    color: var(--text-color);
+    background: var(--frame-background);
+    border-bottom-color: var(--frame-accent);
+    font-weight: 700;
+}
+
+.project-detail-tabs button:focus-visible,
+.project-detail-panel:focus-visible {
+    outline: 2px solid var(--frame-accent);
+    outline-offset: -2px;
+}
+
+.project-detail-panel {
+    min-width: 0;
+    padding: 12px 4px 4px 0;
+    overflow-wrap: anywhere;
+    font-size: 14.75px;
+    line-height: 1.6;
+}
+
+.project-detail-panel[hidden] { display: none; }
+
+.project-copy .project-detail-panel > h4:first-child { margin-top: 0; }
+
+.project-copy p + p { margin-top: 10px; }
+
+.project-copy .project-detail-panel p,
+.project-detail-panel li {
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.project-copy .development-content h4 {
+    color: var(--frame-accent);
+    font-size: 17px;
+    line-height: 1.35;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(145, 182, 200, 0.35);
+}
+
+.development-content ol {
+    padding-left: 24px;
+    margin: 10px 0;
+}
+
+.development-content li + li { margin-top: 6px; }
+
+.development-iteration {
+    border-left: 2px solid var(--frame-accent);
+    padding: 12px 14px;
+    background: rgba(145, 182, 200, 0.06);
+    margin: 14px 0;
+}
+
+.development-iteration h5 {
+    font-size: 16px;
+    color: var(--frame-accent);
+    margin-bottom: 8px;
+}
+
+/* =========================
+   27 - PROTOTYPE DESKTOP LAYOUT
+   ========================= */
+
+@media (min-width: 1201px) {
+    #projects .content-frame { padding: 24px; }
+
+    .project-card--prototype {
+        grid-template-columns: minmax(0, 0.45fr) minmax(0, 0.55fr);
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .project-card--prototype .media-choice { flex-basis: 90px; }
+}
+
+/* On desktop the card matches its category viewport. Only the active
+   text panel scrolls; the gallery, title, skills and tabs stay visible. */
+@media (min-width: 1201px) and (min-height: 650px) {
+    .project-card--prototype {
+        height: var(--project-scroll-height);
+        grid-template-rows: minmax(0, 1fr);
+        align-content: stretch;
+        align-items: stretch;
+    }
+
+    .project-card--prototype .project-copy {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .project-card--prototype .project-header,
+    .project-card--prototype .project-skill-heading,
+    .project-card--prototype .skill-tags {
+        flex-shrink: 0;
+    }
+
+    .project-card--prototype .project-detail-panel {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-y: auto;
+        overflow-x: hidden;
+        overscroll-behavior-y: contain;
+        scrollbar-color: var(--frame-accent) var(--frame-background);
+        scrollbar-width: thin;
+        padding-right: 12px;
+    }
+
+    .project-card--prototype .project-gallery {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .project-card--prototype .media-stage {
+        flex: 0 1 auto;
+        min-height: 0;
+    }
+
+    .project-card--prototype .media-strip,
+    .project-card--prototype .project-gallery > p {
+        flex-shrink: 0;
+    }
+}
+
+/* Stacked layout uses the existing category scroller on smaller screens,
+   avoiding a tiny nested reading viewport beneath the gallery. */
+@media (max-width: 1200px), (max-height: 649px) {
+    .project-scroll:has(.project-card--prototype) {
+        scroll-snap-type: none;
+    }
+}
+
+@media (max-width: 560px) {
+    .project-detail-tabs button { font-size: 13px; padding: 9px 6px; }
+    .project-detail-panel { font-size: 14.75px; }
+    .development-iteration { padding: 10px 12px; }
 }

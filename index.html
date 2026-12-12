@@ -72,12 +72,11 @@
         <div class="intro-content">
 
             <h1>Andrew Wood</h1>
-            <h2>Game Designer</h2>
+            <h2>Game Design Student | Birmingham City University</h2>
 
             <p class="intro-description">
-                I'm a multidisciplinary game designer with a passion for
-                creating immersive worlds, engaging gameplay and interactive
-                experiences. I enjoy combining creativity with technical
+                I'm a multidisciplinary game design student at Birmingham City University with a passion for creating immersive worlds, engaging gameplay and interactive experiences. 
+                I enjoy combining creativity with technical
                 problem-solving, exploring how environments, mechanics
                 and systems can work together to bring ideas to life.
             </p>
@@ -508,7 +507,7 @@
                     <div class="project-category-layout">
                         <div class="project-scroll" id="games-scroll" role="region" aria-label="Games projects" tabindex="0">
                             <!-- PROJECT: Not It! -->
-                            <article class="project-card" id="not-it" data-project-title="Not It!" aria-labelledby="not-it-title">
+                            <article class="project-card project-card--prototype" id="not-it" data-project-title="Not It!" aria-labelledby="not-it-title">
                                 <div class="project-gallery" role="group" aria-label="Not It! media gallery">
                                     <div class="media-stage" aria-live="polite"></div>
                                     <div class="media-strip" role="group" aria-label="Select media">
@@ -518,14 +517,22 @@
                                         <button type="button" class="media-choice" data-kind="image" data-src="assets/images/games/NotItImage2.png">Gameplay screenshot 2</button>
                                         <button type="button" class="media-choice" data-kind="image" data-src="assets/images/games/NotItImage3.png">Gameplay screenshot 3</button>
                                     </div>
-                                </div>
-                                <div class="project-copy">
-                                    <h3 id="not-it-title">Not It!</h3>
-                                    <p class="project-meta">Unity</p>
-                                    <h4>Description</h4>
-                                    <p>Prototype 5 — a digital refinement of the Warmish Turnip paper prototype. A local multiplayer game combining physics-based movement and a hot-potato bomb mechanic.</p>
 
                                     <p><a class="project-link project-cross-link" href="#projects" data-project-panel="Games" data-project-id="warmish-turnip">View the original paper prototype &#8594;</a></p>
+
+                                </div>
+                                <div class="project-copy">
+                                    <div class="project-header">
+                                        <h3 id="not-it-title">Not It!</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <div class="project-icon-links">
+                                                <a href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer" title="itch.io portfolio">
+                                                    <img src="assets/icons/itchio.svg" alt="itch.io portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Game Design</span>
@@ -533,9 +540,77 @@
                                         <span>Local Multiplayer</span>
                                         <span>Prototyping</span>
                                     </div>
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer">itch.io portfolio &#8599;</a>
+
+                                    <div class="project-detail-tabs" role="tablist" aria-label="Project information">
+                                        <button type="button" role="tab" id="not-it-overview-tab" aria-controls="not-it-overview-panel" aria-selected="true" tabindex="0" class="is-active">Game Overview</button>
+                                        <button type="button" role="tab" id="not-it-development-tab" aria-controls="not-it-development-panel" aria-selected="false" tabindex="-1">Development Process</button>
+                                    </div>
+                                    <div class="project-detail-panel project-overview" role="tabpanel" id="not-it-overview-panel" aria-labelledby="not-it-overview-tab" tabindex="0">
+                                        <h4>Introduction</h4>
+                                        <p>A 2 – 4 player local competitive game, an extension from Prototype 3 – Warmish Turnip and brought to the computer. In this game, the player with the bomb must get rid of the bomb by throwing and hitting another player. The players who don’t have the bomb must avoid the bomb at all costs. And remember, the ultimate goal is to end Not It!</p>
+                                        <h4>Technical Information</h4>
+                                        <p>Unity 6000.3.27f2 with the C# scripting language. Mouse controls for menu navigation, keyboard and PlayStation controllers for gameplay. Two different movement styles (Tank Controls &amp; Directional Controls) editable players, fully animated and SFX.</p>
+                                        <h4>Why I Made It</h4>
+                                        <p>Part of my Rapid Prototype Development course, the goal of this assignment was to develop a new prototype influenced from what has been learnt from the previous prototypes. Within this one, I expanded and explored a digital version of prototype 3 with a focus on gameplay, game feel and juice.</p>
+                                        <h4>What Worked Well</h4>
+                                        <p>The gameplay is fun, rapid and accessible to multiple methods of inputs. Gameplay feel is a priority in this game, with a keen focus on movement, bomb throw fluidity and ease of starting and restarting the game. I created a system that accepts pre-determined input types and can be expanded easily upon to allow all different types of controls. The goal is eventually to release this on multiple platforms and not keep it a local game but an on-line game.</p>
+                                        <h4>What I would Improve</h4>
+                                        <p>The look is still very basic and the SFX are there as placeholders. Additionally, not all planned mechanics are implemented as a focus on game feel took priority over this. I would improve this by including additional game mechanics that involve arena manipulation, power boosts, bomb modifiers and additional arenas and game styles (such as low gravity).</p>
+                                        <h4>What I learned</h4>
+                                        <p>Game feel was the real focus for me personally with this prototype as I wanted the movements to feel goofy and enjoyable which were heavily reinforced by UI UX elements. The relationship between actual gameplay and UI / UX is really important to promote replayability and enjoyment within a game and so to provoke the desire and urge to replay, these elements had to work together effectively to make the game fun and leave the players wanting more.</p>
+                                    </div>
+                                    <div class="project-detail-panel development-content" role="tabpanel" id="not-it-development-panel" aria-labelledby="not-it-development-tab" tabindex="0" hidden>
+                                        <h4>Design Question and Success Criteria</h4>
+                                        <p>I want to find out whether a digital version of prototype 3 would be appealing, fun and encourage replayability.</p>
+                                        <p>I will consider this successful when I receive at least five separate people say that they want to play more of the game and not just a demonstration prototype.</p>
+                                        <h4>Prototype Overview</h4>
+                                        <p>A 3D Unity game which develops upon the mechanics of prototype 3. I wanted to take all the systems from prototype 3, the appeal and UI lessons from prototype 4 and the quirky and fun movement mechanics I developed from prototype 1.</p>
+                                        <p>From what I’ve learnt from these prototypes, I wanted to create a ‘friend slop’ style game which allowed for up to 4 people to play at once, had fun and quirky movement as seen in ‘Fall Guys’ and encouraged repeat plays from the target audience. The aim of this game was:</p>
+                                        <ol type="1">
+                                        <li>Same systems as prototype 3 (time based, map manipulation, goal is not to have the bomb at the end of play)</li>
+                                        <li>Fast restart so continuous play is encouraged and starting the game is quick and straight forward</li>
+                                        <li>Have sufficient UI &amp; UX feedback that enhances the experience.</li>
+                                        <li>Multiplayer – local competitive multiplayer which accepts keyboard or different mainstream controller type inputs.</li>
+                                        </ol>
+                                        <h4>Playtesting Plan</h4>
+                                        <p>My approach to playtesting was broken into 4 planned iterations – each iteration having 4 players at a time with a set 1 minute duration time for each match.</p>
+                                        <p><strong>Iteration 1 –</strong> the goal of this was to focus on navigation and that the UI UX experience made sense and was fun</p>
+                                        <p><strong>Iteration 2 –</strong> the goal of this was to test movement and basic bomb throw mechanic</p>
+                                        <p><strong>Iteration 3 –</strong> the goal of this was to test the refined navigation and assess how easy it was to replay the game</p>
+                                        <p><strong>Iteration 4 –</strong> the goal of this was to test updated movement and throwing mechanics and to see if the game feel was right.</p>
+                                        <h4>Key Findings and Iterations</h4>
+                                        <div class="development-iteration">
+                                        <h5>Iteration 1 –</h5>
+                                        <p>For this test, I had created a system that allowed the player to start the game, join a lobby and change the timer (3 options, 1 minute, 2 minutes, 5 minutes). It also started a basic level where the players were not animated or had any interactions.</p>
+                                        <p>The aim of this was to test how navigation felt, that four players from different types of controllers could join, where the UI should be improved and what elements should be added.</p>
+                                        <p>The feedback from the four playtesters were positive, being that both mouse and keyboard worked, multiple types of controllers worked (PlayStation 4,5 controllers tested) and that it was intuitive.</p>
+                                        </div>
+                                        <div class="development-iteration">
+                                        <h5>Iteration 2 –</h5>
+                                        <p>I had improved upon the initial UI by refining the lobby menu to be clearer to what player was in what slot. However, as the aim was to investigate the gameplay movement and bomb throw mechanic the UI wasn’t the focus.</p>
+                                        <p>The feedback from the game feel was that the game was initially too slow, and picking up the bomb was difficult. However, the animations and the meshes created added a lot of game feel and that each of the participants gave advice on how quirky features could be implemented (such as a weird ‘bug’ being found where if you ran into one another and span you could launch one another out of the map).</p>
+                                        <p>From this I got three main bits of feedback:</p>
+                                        <ol type="1">
+                                        <li>Being that there should be a fall mechanic where the players can fall over one another;</li>
+                                        <li>That controllers shouldn’t have the same movement system as the keyboard users;</li>
+                                        <li>The player lobby was confusing as it didn’t show what that player’s avatar looked like. They suggested a character customisation section where they could pick their characters colour.</li>
+                                        </ol>
+                                        </div>
+                                        <div class="development-iteration">
+                                        <h5>Iteration 3 –</h5>
+                                        <p>I implemented all the feedback into my next iteration apart from the fall mechanic. The player lobby now allows the players to choose their colour and their movement schemes. Additionally, movement was increased, the bomb pick up radius was expanded and the menu within the game arena would allow the players to restart the game quicker.</p>
+                                        <p>The response I got from the 6 playtesters were that the game was fun through several games. I managed to get playtesters that hadn’t experienced the game before and they found the controls intuitive and easy to pick up, however were confused / forgot which button it was to pick the bomb back up after an unsuccessful throw. Secondly, the bomb was easily thrown out of the arena because of the increase in speed.</p>
+                                        </div>
+                                        <div class="development-iteration">
+                                        <h5>Iteration 4 –</h5>
+                                        <p>I updated the UI so text appeared around the bomb to show the controls (which changed based on controller input), the bomb now had an AOE indicator, and the throw was changed so it moved more forward than up and it bounced. I added sound effects (all mouth made because it was quirky and added a fun element) to all aspects of the game. The movement was also updated making use of a series of ‘wobble’ bones built through the mesh to manipulate and adjust the movement. This is a stepping stone towards the player falling over but wasn’t scripted in during this test.</p>
+                                        <p>The feedback I got from this was positive. The nine playtesters all responded well and actively played several rounds of the game in one sitting. Each playtester provided their own ideas on how the game could be improved and actively suggested these without being prompted showing evidence of genuine interest.</p>
+                                        </div>
+                                        <h4>Reflection &amp; Development Plan</h4>
+                                        <p>My success criteria were having five separate people say they wanted to play more, and I achieved that three-fold. The gameplay was fun and there was genuine interest in the game’s future with hopes that I would continue working on this in my own time (which I fully intend to do).</p>
+                                        <p>The lessons I learnt from prototype 4 about presentation and reward really helped influence elements of this prototype that didn’t have any influence on the mechanics but made the game much more fun. I feel that the game was a success, that the game is fun, and I have loads of ideas on how to continue advancing this game from mechanics to arena maps, to music and more. Unfortunately, I was unable to implement one key area of prototype 3 which was the arena manipulation.</p>
+                                        <p>Whereas this would be straightforward to do, I wanted the movement and player experience to be prioritised over player abilities as I felt these are fundamental elements of the game. This did however result in some feedback being that the non-bomb players had little to do. Additionally, while there were situations where players actively wanted to play again, this only demonstrates immediate replay appeal but longer-term replayability would require additional testing as I believe this will increase in relation to content.</p>
+                                        <p>In conclusion, I am very positive with the state of the prototype and am keen to further work on this, my next steps are to prioritise arena manipulations and player abilities to address the concern that the non-bomb players have little to do. Also, I’d like to make a new arena based within a house style location over a football field but that would require arena manipulation features to be implemented and tested first.</p>
                                     </div>
                                 </div>
                             </article>
@@ -552,21 +627,28 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="30-minutes-title">30 Minutes</h3>
-                                    <p class="project-meta">Unity</p>
-                                    <h4>Description</h4>
-                                    <p>Created for the 2026 Global Game Jam and its mask theme. Inspired by The Oregon Trail, this survival game challenges players to navigate the Arctic after losing their facial protection.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="30-minutes-title">30 Minutes</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <div class="project-icon-links">
+                                                <a href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer" title="itch.io portfolio">
+                                                    <img src="assets/icons/itchio.svg" alt="itch.io portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Collaborative Development</span>
                                         <span>Survival Mechanics</span>
                                         <span>Game Design</span>
                                     </div>
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer">itch.io portfolio &#8599;</a>
-                                    </div>
+
+                                    <h4>Description</h4>
+                                    <p>Created for the 2026 Global Game Jam and its mask theme. Inspired by The Oregon Trail, this survival game challenges players to navigate the Arctic after losing their facial protection.</p>
+
+
                                 </div>
                             </article>
                             <!-- PROJECT: Please Focus -->
@@ -579,15 +661,22 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="please-focus-title">Please Focus</h3>
-                                    <p class="project-meta">Unreal Engine</p>
-                                    <h4>Description</h4>
-                                    <p>Ongoing project — playable demo.</p>
-
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer">itch.io portfolio &#8599;</a>
+                                    <div class="project-header">
+                                        <h3 id="please-focus-title">Please Focus</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/Unreal.svg" alt="Unreal Engine" title="Unreal Engine">
+                                            <div class="project-icon-links">
+                                                <a href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer" title="itch.io portfolio">
+                                                    <img src="assets/icons/itchio.svg" alt="itch.io portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
                                     </div>
+                                    <h4>Description</h4>
+                                    <p>Submission for Gamebridge 2026</p>
+                                    <p>Please Focus - A game where you're in charge of a group of students in order to finish your project. Progress through classes, through terms and through years and work hard to get the best grade possible.</p>
+                                    <p>And always, remember to just, please, focus</p>
+
                                 </div>
                             </article>
                             <!-- PROJECT: Gunstar Reloaded -->
@@ -603,15 +692,23 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="gunstar-reloaded-title">Gunstar Reloaded</h3>
-                                    <p class="project-meta">Unity</p>
-                                    <h4>Description</h4>
-                                    <p>University assignment.</p>
-
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer">itch.io portfolio &#8599;</a>
+                                    <div class="project-header">
+                                        <h3 id="gunstar-reloaded-title">Gunstar Reloaded</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <div class="project-icon-links">
+                                                <a href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer" title="itch.io portfolio">
+                                                    <img src="assets/icons/itchio.svg" alt="itch.io portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
                                     </div>
+                                    <h4>Description</h4>
+                                    <p>First Project in Unreal 5.6.1 following my University Course.</p>
+                                    <p>The game is a re-imagination of the Megadrive game 'Gunstar Heroes'. You play as one of the heroes, fighting through a forest to defeat the boss. The game features respawning mechanics, different weapon types, an integrated setting system and a working score tracking system.</p>
+                                    <p>Please note, that several assets we're taken from the 'Fab' store directly and used in this prototype.</p>
+                                    <p>Please note, the music used for this game was taken from the original game and not my own work.</p>
+
                                 </div>
                             </article>
                             <!-- PROJECT: There is a Line -->
@@ -626,19 +723,27 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="there-is-a-line-title">There is a Line</h3>
-                                    <p class="project-meta">Unity</p>
-                                    <h4>Description</h4>
-                                    <p>University assignment.</p>
-
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer">itch.io portfolio &#8599;</a>
+                                    <div class="project-header">
+                                        <h3 id="there-is-a-line-title">There is a Line</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <div class="project-icon-links">
+                                                <a href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer" title="itch.io portfolio">
+                                                    <img src="assets/icons/itchio.svg" alt="itch.io portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
                                     </div>
+                                    <h4>Description</h4>
+                                    <p>Hello</p>
+                                    <p>This is my first game ever created following my University Course. The game was built within Unity using C# and is a platform game with several hazard, a slight story line and intuitive gameplay.</p>
+                                    <p>The setting is portalesque where you are challenged to complete the level following the orders of a mysterious figure.</p>
+                                    <p>I hope you enjoy!</p>
+
                                 </div>
                             </article>
                             <!-- PROJECT: A.W.E.I.N.E.R. -->
-                            <article class="project-card" id="aweiner" data-project-title="A.W.E.I.N.E.R." aria-labelledby="aweiner-title">
+                            <article class="project-card project-card--prototype" id="aweiner" data-project-title="A.W.E.I.N.E.R." aria-labelledby="aweiner-title">
                                 <div class="project-gallery" role="group" aria-label="A.W.E.I.N.E.R. media gallery">
                                     <div class="media-stage" aria-live="polite"></div>
                                     <div class="media-strip" role="group" aria-label="Select media">
@@ -650,24 +755,70 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="aweiner-title">A.W.E.I.N.E.R.</h3>
-                                    <p class="project-meta">Unity</p>
-                                    <h4>Description</h4>
-                                    <p>Prototype 1 — an exploration of 360-degree platform movement.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="aweiner-title">A.W.E.I.N.E.R.</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <div class="project-icon-links">
+                                                <a href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer" title="itch.io portfolio">
+                                                    <img src="assets/icons/itchio.svg" alt="itch.io portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Movement Mechanics</span>
                                         <span>Prototyping</span>
                                     </div>
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer">itch.io portfolio &#8599;</a>
+
+                                    <div class="project-detail-tabs" role="tablist" aria-label="Project information">
+                                        <button type="button" role="tab" id="aweiner-overview-tab" aria-controls="aweiner-overview-panel" aria-selected="true" tabindex="0" class="is-active">Game Overview</button>
+                                        <button type="button" role="tab" id="aweiner-development-tab" aria-controls="aweiner-development-panel" aria-selected="false" tabindex="-1">Development Process</button>
+                                    </div>
+                                    <div class="project-detail-panel project-overview" role="tabpanel" id="aweiner-overview-panel" aria-labelledby="aweiner-overview-tab" tabindex="0">
+                                        <h4>Introduction</h4>
+                                        <p>A simple 2D platform game where the player must navigate on, under and besides platforms to finish the level.</p>
+                                        <h4>Technical Information</h4>
+                                        <p>Made in Unity 6000.6.3f1 with the C# scripting language. Keyboard controls of WASD and Space for Jump and Double Jump.</p>
+                                        <h4>Why I Made It</h4>
+                                        <p>Part of my Rapid Prototype Development course,  I had to create a prototype which tested a different approach to movement. My focus was on whether being able to move along all sides of a platform would enhance a platformer game.</p>
+                                        <h4>What Worked Well</h4>
+                                        <p>The mechanics work well and movement is fluid around corners of the platforms. Additionally, gravity is still active and effects all elements of the game which promotes complexity in the gameplay.</p>
+                                        <h4>What I would Improve</h4>
+                                        <p>The control around the corners was difficult to get right and still requires some improvements. Additionally, its very basic with little to no UI considerations taken.</p>
+                                        <h4>What I learned</h4>
+                                        <p>From this project, I learnt how to create an interesting way to navigate through a platformer style game. Where as traditional platformers require you to always be on top of the platform, this mechanic shows evidence that this limitation of traditional movement should be challenged to create interesting gameplay.</p>
+                                    </div>
+                                    <div class="project-detail-panel development-content" role="tabpanel" id="aweiner-development-panel" aria-labelledby="aweiner-development-tab" tabindex="0" hidden>
+                                        <h4>Design Question and Success Criteria</h4>
+                                        <p>I want to find out whether a movement system within a 2D platformer allows the player to move along all faces of a platform without falling off to see if this creates a fun, interesting and challenging approach to movement.</p>
+                                        <p>I will consider this a success if this mechanic creates an interesting, fun and challenging way of navigating through gameplay based on feedback from playtesters.</p>
+                                        <h4>Prototype Overview</h4>
+                                        <p>Within Unity, I have created a capsule player sprite which can move and jump around a platform and maintains their own orientation despite gravity and the side of the platform they are on. Gravity is still in effect as it is needed for when jumping from platform to platform.</p>
+                                        <h4>Playtesting Plan</h4>
+                                        <p>I involved players who are both familiar and unfamiliar with platform games and providing them with control instructions and a goal of navigating through a small level. However, the movement mechanic being explored was not divulged to the play testers to ascertain</p>
+                                        <ol type="a">
+                                        <li>how easy this mechanic was to pick up and</li>
+                                        <li>how fun this mechanic is.</li>
+                                        </ol>
+                                        <h4>Key Findings and Iterations</h4>
+                                        <p>Every play tester loved the feel and surprise concerning the edge management system after they each launched themselves off the edge of the platforms without expecting the character to move around the faces of the platform instead of straight into the void.</p>
+                                        <p>Feedback identified two areas that needed development.</p>
+                                        <ol type="1">
+                                        <li>The edges around the platform felt loose – this was fixed by introducing more pull variables in the code which reflected the angle that the player was traversing.</li>
+                                        <li>It was difficult to escape the pull from the platforms – I resolved this through a double jump function to ensure that the player had a greater jump movement under their control.</li>
+                                        </ol>
+                                        <h4>Reflection &amp; Development Plan</h4>
+                                        <p>This prototype worked well, positive feedback from the four playtesters providing a response that complies with the success criteria however as the level was so short was this initial positive feedback just a response from the surprise or from the actual gameplay?</p>
+                                        <p>Additionally, the size and complexity of the play environment being minimal possibly didn’t sufficiently test the full scope and playability of the movement mechanic.</p>
+                                        <p>To further develop this idea, balance and feel is key so larger more complicated play maps would be needed to fully flesh out this movement mechanic.</p>
+                                        <p>What I found particularly challenging, and rewarding, about this prototype was how to create a mechanic where the player would stick to every side of the platform with out falling off without removing gravity. Keeping gravity was key here as it adds a significant factor to play with in terms of play challenge.</p>
                                     </div>
                                 </div>
                             </article>
                             <!-- PROJECT: Voice Commands -->
-                            <article class="project-card" id="voice-commands" data-project-title="Voice Commands" aria-labelledby="voice-commands-title">
+                            <article class="project-card project-card--prototype" id="voice-commands" data-project-title="Voice Commands" aria-labelledby="voice-commands-title">
                                 <div class="project-gallery" role="group" aria-label="Voice Commands media gallery">
                                     <div class="media-stage" aria-live="polite"></div>
                                     <div class="media-strip" role="group" aria-label="Select media">
@@ -679,40 +830,146 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="voice-commands-title">Voice Commands</h3>
-                                    <p class="project-meta">Unity</p>
-                                    <h4>Description</h4>
-                                    <p>Prototype 2 — an exploration of vocal controls as a gameplay input method.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="voice-commands-title">Voice Commands</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <div class="project-icon-links">
+                                                <a href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer" title="itch.io portfolio">
+                                                    <img src="assets/icons/itchio.svg" alt="itch.io portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Alternative Input</span>
                                         <span>Prototyping</span>
                                     </div>
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer">itch.io portfolio &#8599;</a>
+
+                                    <div class="project-detail-tabs" role="tablist" aria-label="Project information">
+                                        <button type="button" role="tab" id="voice-commands-overview-tab" aria-controls="voice-commands-overview-panel" aria-selected="true" tabindex="0" class="is-active">Game Overview</button>
+                                        <button type="button" role="tab" id="voice-commands-development-tab" aria-controls="voice-commands-development-panel" aria-selected="false" tabindex="-1">Development Process</button>
+                                    </div>
+                                    <div class="project-detail-panel project-overview" role="tabpanel" id="voice-commands-overview-panel" aria-labelledby="voice-commands-overview-tab" tabindex="0">
+                                        <h4>Introduction</h4>
+                                        <p>A simple 2D game where the player must use voice commands to move their avatar across the map and to the end point.</p>
+                                        <h4>Technical Information</h4>
+                                        <p>Unity 6000.3.20f1 with the C# scripting language. Voice controls that cover navigation and menu navigation.</p>
+                                        <h4>Why I Made It</h4>
+                                        <p>Part of my Rapid Prototype Development course, I had to create a mechanic where only one input type can be used to create gameplay. My input type was voice command as this area highlights accessibility possibilities and is difficult to do well.</p>
+                                        <h4>What Worked Well</h4>
+                                        <p>I managed to script a working voice control system within Unity that allows one-word commands to influence the players actions.</p>
+                                        <h4>What I would Improve</h4>
+                                        <p>The way that this was scripted requires the use of the default windows voice recognition software, this created latency issues and unreliable word recognition. To resolve this, I would look into developing a voice recognition system that didn’t require Unity to talk to Windows.</p>
+                                        <h4>What I learned</h4>
+                                        <p>I learnt that a voice command system, while opening accessibility access, is difficult to make a game with this as its primary input source. I would however, strongly consider using this approach to enhance game feel by allowing voice commands to influence certain elements of the game, for example in a car you could say ‘radio’ and the radio would turn on or off.</p>
+                                    </div>
+                                    <div class="project-detail-panel development-content" role="tabpanel" id="voice-commands-development-panel" aria-labelledby="voice-commands-development-tab" tabindex="0" hidden>
+                                        <h4>Design Question and Success Criteria</h4>
+                                        <p>I want to find out whether using voice controls for movement over traditional controls would create a fun, interesting and challenging method of play with a focus on increasing accessibility to games.</p>
+                                        <p>I will consider this idea successful if this method of control creates a fun, interesting and reliable control system and allows those who cannot use keyboards or controllers a way to play a game.</p>
+                                        <h4>Prototype Overview</h4>
+                                        <p>A 2D game built within Unity (using KeywordRecognizer), where the player would speak into a microphone (is set up to link to whatever the default microphone is) and say basic commands such as, “Up”, “Down”, “Left”, “Right”, “Reset” and “Quit” to control gameplay.</p>
+                                        <p>The goal of the game is to move the character sprite to the end point.</p>
+                                        <h4>Playtesting Plan</h4>
+                                        <p>The plan is to involve play testers who a) don’t speak English fluently, b) have a varying level of gaming experience and c) have varying experience with voice controlled inputs. The players will be given a microphone, a playable version of the game and the controls will appear on the screen. The goal will be explained to them and will also appear on the screen.</p>
+                                        <h4>Key Findings and Iterations</h4>
+                                        <p>I recruited six participants to play test the mechanics prototype and the one main result was consistent (there was a secondary finding as well which was that the player could move out of bounds but this was resolved quickly by creating a rigid body border around the map). The main finding can be split into three identified problems:</p>
+                                        <ol type="1">
+                                        <li>Inconsistent word recognition;</li>
+                                        <li>Sensitivity to Speaking speed;</li>
+                                        <li>Uncertainty about when to speak.</li>
+                                        </ol>
+                                        <p>It was discovered that the speech recognition system that links from Unity to Windows created inconsistent results despite variance taken into consideration during coding. The playtesters couldn’t speak too fast or too slowly but if you said the same word repeatedly and rapidly it would pick that word up.</p>
+                                        <p>To counter this, I introduced a symbol around the player to a) control and show when you could talk and b) when the system recognised a word however this also resulted in inconsistencies.</p>
+                                        <h4>Reflection &amp; Development Plan</h4>
+                                        <p>In summary, the success criteria were not fully met with the gameplay not being fun, interesting or reliable however did increase accessibility for players.  The prototype was interesting to do and highlighted several limitations to the system that resulted in the poor test results.</p>
+                                        <p>Firstly, the potential for increased accessibility was proven as multiple playtesters were multilingual and commands were recognised consistently across different accents.</p>
+                                        <p>Secondly, the technical limitation and reliability evidenced by the voice recognition latency could be addressed in the future by implementing a custom scripted voice recognition system however this wouldn’t change the game being fun, just accessibility.</p>
+                                        <p>However, despite this, when the voice recognition worked, it worked as designed but would require extensive custom scripting to get it into a more diegetic state.</p>
+                                        <p>On reflection, because of the issues caused by the voice command inconsistency the gameplay was not fun or enjoyable and so does not meet the success criteria. However, the current mechanic could work well as not necessarily a primary control system but could be used to enhance immersion for the player, for example the player returning home, speaking into their controller and saying lights and the lights of the house would turn on.</p>
                                     </div>
                                 </div>
                             </article>
                             <!-- PROJECT: The Paper One - Warmish Turnip -->
-                            <article class="project-card project-card--text-only" id="warmish-turnip" data-project-title="The Paper One - Warmish Turnip" aria-labelledby="warmish-turnip-title">
-                                <div class="project-copy">
-                                    <h3 id="warmish-turnip-title">The Paper One - Warmish Turnip</h3>
-                                    <p class="project-meta">Paper-based</p>
-                                    <h4>Description</h4>
-                                    <p>Prototype 3 — a tabletop hot-potato game and the foundation for Not It!</p>
-
+                            <article class="project-card project-card--prototype" id="warmish-turnip" data-project-title="The Paper One - Warmish Turnip" aria-labelledby="warmish-turnip-title">
+								<div class="project-gallery" role="group" aria-label="The Paper One - Warmish Turnip media gallery">
+									<div class="media-stage" aria-live="polite"></div>
+									<div class="media-strip" role="group" aria-label="Select media">
+										<button type="button" class="media-choice" data-kind="image" data-src="assets/images/games/paperoneImage1.png">Gameplay screenshot 1</button>
+									</div>
                                     <p><a class="project-link project-cross-link" href="#projects" data-project-panel="Games" data-project-id="not-it">View the digital refinement &#8594;</a></p>
+								</div>
+								<div class="project-copy">
+                                    <div class="project-header">
+                                        <h3 id="warmish-turnip-title">The Paper One - Warmish Turnip</h3>
+                                        <div class="project-icons">
+                                            <span class="project-format">Paper-based</span>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Paper Prototyping</span>
                                         <span>Game Mechanics</span>
                                     </div>
+
+                                    <div class="project-detail-tabs" role="tablist" aria-label="Project information">
+                                        <button type="button" role="tab" id="warmish-turnip-overview-tab" aria-controls="warmish-turnip-overview-panel" aria-selected="true" tabindex="0" class="is-active">Game Overview</button>
+                                        <button type="button" role="tab" id="warmish-turnip-development-tab" aria-controls="warmish-turnip-development-panel" aria-selected="false" tabindex="-1">Development Process</button>
+                                    </div>
+                                    <div class="project-detail-panel project-overview" role="tabpanel" id="warmish-turnip-overview-panel" aria-labelledby="warmish-turnip-overview-tab" tabindex="0">
+                                        <h4>Introduction</h4>
+                                        <p>A tabletop paper based game involving two players in a ‘hot – potato’ themed game. The objective is to not have the bomb by the time the timer runs out.</p>
+                                        <h4>Technical Information</h4>
+                                        <p>Two player game requires a timer, a d6, a d10, two tokens for the players, 1 token for the bomb, a grid based map and several quadrilaterals for the arena manipulation parts.</p>
+                                        <h4>Why I Made It</h4>
+                                        <p>Part of my Rapid Prototype Development course, I was tasked to create a prototype in which several systems interact in a way that creates predictable and unpredictable styles of play.</p>
+                                        <h4>What Worked Well</h4>
+                                        <p>The tabletop approach to the game allowed a more personal way of exploring a game. It was also fun to see how many ways tension and random variables could influence gameplay in a fun and dramatic way.</p>
+                                        <h4>What I would Improve</h4>
+                                        <p>The rules relating to the bomb thrower need to be improved so it is easier to get rid of the bomb to the other player and get away. It was difficult to give appropriate game balance to this aspect without adding too many rules and systems.</p>
+                                        <h4>What I learned</h4>
+                                        <p>I learnt how time pressure linked with random variables can make effective ways to promote fun and replayability of a game. In addition, how a traditional game can be re-examined and remade in a new and interesting format as this game was heavily inspired by the ‘hot-potato’ style of game.</p>
+                                    </div>
+                                    <div class="project-detail-panel development-content" role="tabpanel" id="warmish-turnip-development-panel" aria-labelledby="warmish-turnip-development-tab" tabindex="0" hidden>
+                                        <h4>Design Question and Success Criteria</h4>
+                                        <p>This prototype focused on the exploration of how different systems interact to create both intentional and unintentional gameplay. I focused upon a paper-based format and explored random chance to allow fortune vs misfortune to see how the players would adapt.</p>
+                                        <p>My success criteria were to create a fun and interesting game based on strategy, time pressure and random chance with high consideration that the random elements do not become fun blockers.</p>
+                                        <h4>Prototype Overview</h4>
+                                        <p>The game objective is to not have the bomb by the end of play to win. I created a grid-based map that the two players would move through with the following systems: movement; map manipulation (through moving ‘walls’); time pressure; player phase actions (sprint, throw, manipulate map)</p>
+                                        <ol type="a">
+                                        <li>Before play, the player with the bomb was the person who lost at rock, paper and scissors. Each player started in opposite corners.</li>
+                                        <li>The map pieces that acted as blockers were placed randomly around the map – each map platform was placed evenly, and each player had to agree upon game start the platforms were fairly placed.</li>
+                                        </ol>
+                                        <h4>Playtesting Plan</h4>
+                                        <p>The playtesting focus was to test three different elements: The timer; the movement; the actions. These elements would be changed per iteration and will be detailed below.</p>
+                                        <p>The initial testing was set as: bomb timer being a d6 which goes down after both players have a turn; set up to 6 squares movement (no diagonals); the bomb holder could throw the bomb, move a map tile (in one direction) or sprint (move again) whereas the non-bomb holder could only move a map tile or sprint. I intended to observe from the players fun, strategic decision making, player frustration, fairness and unexpected interactions between systems. Each playtest would comprise of 2 players.</p>
+                                        <h4>Key Findings and Iterations</h4>
+                                        <div class="development-iteration">
+                                        <h5>Iteration 1 –</h5>
+                                        <p>The results from this playtest was the line of sight was unclear and so a rule of if two corners of the player token could see the corresponding corners of the second player token then LOS was clear. The rock paper scissors start was a good idea and introduced a fun element to the game. The map movement worked well however it was almost impossible for the bomb owner to pass the bomb to the other person as movements were matched and so distance could not be shortened. The d10 to determine bomb throw distance worked well and so the area manipulation stayed and the throw ability stayed for the next iteration.</p>
+                                        </div>
+                                        <div class="development-iteration">
+                                        <h5>Iteration 2 –</h5>
+                                        <p>the changes here were that movement was now restricted to a d6 (not a set value) and the bomb timer was a 5-minute sand timer. The results from these changes were positive with the sand timer providing greater tension to the game play and encouraged rapid decisions. However, same issue arose that closing the distance was difficult to do. This was addressed by allowing the bomb thrower to have two actions during the ability phase.</p>
+                                        </div>
+                                        <div class="development-iteration">
+                                        <h5>Iteration 3 –</h5>
+                                        <p>Sand timer changed to a random timer which the players could not see in addition the bomb owner had two actions. The results from this were that the back and forth was countered a little however, the bomb thrower still had difficulties getting rid of the bomb AND getting away. This was an improvement on the previous issue but still required balancing. The proposed next changes would be investigating this gameplay through more players and so there would be more opportunities for the non-bomb players to help / hinder each other.</p>
+                                        </div>
+                                        <h4>Reflection &amp; Development Plan</h4>
+                                        <p>The original question focused on systems within a game create unique play style which differ every time the game is played in a way that encouraged replayability.</p>
+                                        <p>In terms of fun, the responses from each of the 5 playtesters were that the game got more fun through the iterations however the balance of the game was the main problem which never fully got resolved.</p>
+                                        <p>If I were to address this, I would firstly, investigate additional movement / game phases to allow the bomb thrower to either move before or after the other player.</p>
+                                        <p>Secondly, the map manipulation feature could be adjusted so the bomb thrower could move several map pieces up to a set number of squares rather than just one.</p>
+                                        <p>Finally, multiple players would allow more opportunities for these different mechanics to interact. I came away from this project seeing potential however, the design question sought to find ways in which intended and unintended play could arise through the game and because of the fast nature of the game, unintended aspects didn’t appear possibly because of the limitation of the board game, the rigidity of the systems and the intention of making a fast-paced fun game influenced by random chance.</p>
+                                        <p>Please see Not It for the digital exploration of this game.</p>
+                                    </div>
                                 </div>
                             </article>
                             <!-- PROJECT: Dragon Fight -->
-                            <article class="project-card" id="dragon-fight" data-project-title="Dragon Fight" aria-labelledby="dragon-fight-title">
+                            <article class="project-card project-card--prototype" id="dragon-fight" data-project-title="Dragon Fight" aria-labelledby="dragon-fight-title">
                                 <div class="project-gallery" role="group" aria-label="Dragon Fight media gallery">
                                     <div class="media-stage" aria-live="polite"></div>
                                     <div class="media-strip" role="group" aria-label="Select media">
@@ -724,19 +981,62 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="dragon-fight-title">Dragon Fight</h3>
-                                    <p class="project-meta">Unity</p>
-                                    <h4>Description</h4>
-                                    <p>Prototype 4 — an exploration of insult-based gameplay.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="dragon-fight-title">Dragon Fight</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <div class="project-icon-links">
+                                                <a href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer" title="itch.io portfolio">
+                                                    <img src="assets/icons/itchio.svg" alt="itch.io portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Dialogue Mechanics</span>
                                         <span>Prototyping</span>
                                     </div>
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://alittlewoodenduck.itch.io" target="_blank" rel="noopener noreferrer">itch.io portfolio &#8599;</a>
+
+                                    <div class="project-detail-tabs" role="tablist" aria-label="Project information">
+                                        <button type="button" role="tab" id="dragon-fight-overview-tab" aria-controls="dragon-fight-overview-panel" aria-selected="true" tabindex="0" class="is-active">Game Overview</button>
+                                        <button type="button" role="tab" id="dragon-fight-development-tab" aria-controls="dragon-fight-development-panel" aria-selected="false" tabindex="-1">Development Process</button>
+                                    </div>
+                                    <div class="project-detail-panel project-overview" role="tabpanel" id="dragon-fight-overview-panel" aria-labelledby="dragon-fight-overview-tab" tabindex="0">
+                                        <h4>Introduction</h4>
+                                        <p>An Educational, Turn-Based and Fantasy game, with a few twists! Experience what it would be like to hurl insults from knight to knight and learn all the counters.</p>
+                                        <h4>Technical Information</h4>
+                                        <p>Unity 6000.3.27f2 with the C# scripting language. Mouse controls for two players. Click to select your insult then pass the mouse to the second player for them to respond.</p>
+                                        <h4>Why I Made It</h4>
+                                        <p>Part of my Rapid Prototype Development course, this project was an exploration of how preconceived concepts of game genres can be subverted and changed to create new and fun ways of play.</p>
+                                        <h4>What Worked Well</h4>
+                                        <p>The game provides a humorous example of a specific style of conversation where the players must select an insult and the other has to counter it using the common theme to indicate the correct response. Heavily inspired by the Monkey Island series, this game explores that mechanic to playfully twist an educational game in teaching the player something that isn’t generally taught in an educational game.</p>
+                                        <h4>What I would Improve</h4>
+                                        <p>I would move the game away from specifically two player and introduce thematic AI enemies. Each player would then move through a tournament style game, learning new insults as they go, until they eventually meet with unique insult options. This would be an appropriate way to increase reliability and depth to the concept.</p>
+                                        <h4>What I learned</h4>
+                                        <p>From this game, I learnt how certain expectations should not be subverted as within this game, I made the losing condition who had the most points from successful insults. This unfortunately robbed the player from a fun game as the conclusion of the game removed the enjoyment from the insults themselves.</p>
+                                    </div>
+                                    <div class="project-detail-panel development-content" role="tabpanel" id="dragon-fight-development-panel" aria-labelledby="dragon-fight-development-tab" tabindex="0" hidden>
+                                        <h4>Design Question and Success Criteria</h4>
+                                        <p>I want to find out whether adding a twist upon an established genre would result in a fun and enjoyable gameplay experience.</p>
+                                        <p>I will consider this idea successful if the twists on the genres are unexpected but fun and make sense in relation to the gameplay experience.</p>
+                                        <h4>Prototype Overview</h4>
+                                        <p>I created a 3D game within Unity for two players with the genres of Fantasy, Turn-Based and Educational.</p>
+                                        <p>The way I planned to create a twist of the established genre but firstly creating a game where fantasy is from the imagination of two children playing dress up.</p>
+                                        <p>Turn-based was twisted by even though the game would be taken one after another, the whole game is dominated by a timer and so ultimately the game is time based.</p>
+                                        <p>Thirdly, I twisted the educational genre by making what’s being taught something that wouldn’t be taught in an educational game.</p>
+                                        <p>These twists resulted in a turn-based insult game where the players were children dressed up as knights. The insults were fantasy-themed and by the end of the timer it would be revealed by a ‘mother’ figure to appear to tell the children to stop playing.</p>
+                                        <h4>Playtesting Plan</h4>
+                                        <p>I plan to play test this with an audience who have already established understanding of what each genre of game should be like to see how effective my subversion of the genre was.</p>
+                                        <p>The instructions that were given were the controls (mouse only) and that they must learn and retort to the insults. I intentionally left out that despite the score going up, the player that had the highest score would ultimately be the loser as the mother would ‘tell off’ the player who had successfully insulted their friend the most.</p>
+                                        <h4>Key Findings and Iterations</h4>
+                                        <p>6 players playtested the game which covered lecturers and students of my class. The feedback I got was not what I expected, and I received three main bits of feedback.</p>
+                                        <p>Firstly, the initial gameplay was fun, however the insults were difficult to pick up and to find the counter to each of the insults. I had paired each insult up to themes, for example an armour insult would have an armour-based retort, however this was not clear enough from the players.</p>
+                                        <p>Secondly, the clock timer at the top of the stage didn’t fit within the scene. It was a digital timer and if I had considered the UI sufficiently, I should have made this theme appropriate such as a sand timer, as it was digital it removed immersion and believability of the setting.</p>
+                                        <p>Thirdly, the losing condition completely removed the fun from the game. As the player who had insulted successfully the most lost, the play testers said that the fun was removed because of that and so they weren’t inclined to play again.</p>
+                                        <h4>Reflection &amp; Development Plan</h4>
+                                        <p>The challenge of adding so many subversions into this game was a big blocker for me and so I made a game that fit with my twists instead of making a game and adjusting it to the twists. Because of this, I got bogged down by the twists resulting in only one iteration and a game that was not fun to play resulting in my success criteria not being met.</p>
+                                        <p>The losing condition at the end removed fun and so resulted in negative reviews of the prototype. If I was to further this game, I would change the loss conditions, increase depth of game by making thematical opponents and having their insults based on that theme and finally I would expand the game to be a tournament style game where each victory resulted in the player learning different insults. This would lead to a final insult duel where each player would have different types of insults and so depth of play would increase.</p>
                                     </div>
                                 </div>
                             </article>
@@ -760,21 +1060,28 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="melissani-cave-title">Melissani Cave</h3>
-                                    <p class="project-meta">Blender</p>
-                                    <h4>Description</h4>
-                                    <p>A modelling exercise inspired by Mediterranean caves, including the Melissani Caves, exploring natural formations and environmental composition.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="melissani-cave-title">Melissani Cave</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/blender.svg" alt="Blender" title="Blender">
+                                            <div class="project-icon-links">
+                                                <a href="https://www.artstation.com/alittlewoodenduc2" target="_blank" rel="noopener noreferrer" title="ArtStation portfolio">
+                                                    <img src="assets/icons/artstation.svg" alt="ArtStation portfolio (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Organic Modelling</span>
                                         <span>Environment Design</span>
                                         <span>Lighting</span>
                                     </div>
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://www.artstation.com/alittlewoodenduc2" target="_blank" rel="noopener noreferrer">ArtStation portfolio &#8599;</a>
-                                    </div>
+
+                                    <h4>Description</h4>
+                                    <p>A modelling exercise inspired by Mediterranean caves, including the Melissani Caves, exploring natural formations and environmental composition.</p>
+
+
                                 </div>
                             </article>
                             <!-- PROJECT: Hungry Moon -->
@@ -789,22 +1096,32 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="hungry-moon-title">Hungry Moon</h3>
-                                    <p class="project-meta">Blender / Unreal Engine</p>
-                                    <h4>Description</h4>
-                                    <p>A collection of models exploring a run-down kebab shop within a cyberpunk world. The environment tells the story of its unseen owner.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="hungry-moon-title">Hungry Moon</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/blender.svg" alt="Blender" title="Blender">
+                                            <img src="assets/icons/Unreal.svg" alt="Unreal Engine" title="Unreal Engine">
+                                            <div class="project-icon-links">
+                                                <a href="https://www.artstation.com/alittlewoodenduc2" target="_blank" rel="noopener noreferrer" title="ArtStation portfolio">
+                                                    <img src="assets/icons/artstation.svg" alt="ArtStation portfolio (opens in a new tab)">
+                                                </a>
+                                                <a href="https://www.fab.com/sellers/alittlewoodenduck" target="_blank" rel="noopener noreferrer" title="Fab Store">
+                                                    <img src="assets/icons/fab.svg" alt="Fab Store (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>3D Modelling</span>
                                         <span>Environmental Storytelling</span>
                                         <span>Material Creation</span>
                                     </div>
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://www.artstation.com/alittlewoodenduc2" target="_blank" rel="noopener noreferrer">ArtStation portfolio &#8599;</a>
-                                        <a class="project-link" href="https://www.fab.com/sellers/alittlewoodenduck" target="_blank" rel="noopener noreferrer">Fab Store &#8599;</a>
-                                    </div>
+
+                                    <h4>Description</h4>
+                                    <p>A collection of models exploring a run-down kebab shop within a cyberpunk world. The environment tells the story of its unseen owner.</p>
+
+
                                 </div>
                             </article>
                             <!-- PROJECT: Silver Koi -->
@@ -818,22 +1135,32 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="silver-koi-title">Silver Koi</h3>
-                                    <p class="project-meta">Blender / Unreal Engine</p>
-                                    <h4>Description</h4>
-                                    <p>A collection of meshes set in the same world as Hungry Moon. A clean sushi shop with a focus on bringing the environment to life through animation and more refined material creation.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="silver-koi-title">Silver Koi</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/blender.svg" alt="Blender" title="Blender">
+                                            <img src="assets/icons/Unreal.svg" alt="Unreal Engine" title="Unreal Engine">
+                                            <div class="project-icon-links">
+                                                <a href="https://www.artstation.com/alittlewoodenduc2" target="_blank" rel="noopener noreferrer" title="ArtStation portfolio">
+                                                    <img src="assets/icons/artstation.svg" alt="ArtStation portfolio (opens in a new tab)">
+                                                </a>
+                                                <a href="https://www.fab.com/sellers/alittlewoodenduck" target="_blank" rel="noopener noreferrer" title="Fab Store">
+                                                    <img src="assets/icons/fab.svg" alt="Fab Store (opens in a new tab)">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Environment Modelling</span>
                                         <span>Material Creation</span>
                                         <span>Worldbuilding</span>
                                     </div>
-                                    <!-- These are portfolio/profile URLs; replace with individual project URLs if available. -->
-                                    <div class="project-external-links">
-                                        <a class="project-link" href="https://www.artstation.com/alittlewoodenduc2" target="_blank" rel="noopener noreferrer">ArtStation portfolio &#8599;</a>
-                                        <a class="project-link" href="https://www.fab.com/sellers/alittlewoodenduck" target="_blank" rel="noopener noreferrer">Fab Store &#8599;</a>
-                                    </div>
+
+                                    <h4>Description</h4>
+                                    <p>A collection of meshes set in the same world as Hungry Moon. A clean sushi shop with a focus on bringing the environment to life through animation and more refined material creation.</p>
+
+
                                 </div>
                             </article>
                         </div>
@@ -855,16 +1182,23 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="not-it-character-title">Not It Character</h3>
-                                    <p class="project-meta">Blender / Unity / Unreal Engine</p>
-                                    <h4>Description</h4>
-                                    <p>A character mesh for Not It! featuring exaggerated, playful animations designed to enhance gameplay.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="not-it-character-title">Not It Character</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/blender.svg" alt="Blender" title="Blender">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <img src="assets/icons/Unreal.svg" alt="Unreal Engine" title="Unreal Engine">
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Character Animation</span>
                                         <span>Gameplay Feedback</span>
                                     </div>
+
+                                    <h4>Description</h4>
+                                    <p>A character mesh for Not It! featuring exaggerated, playful animations designed to enhance gameplay.</p>
+
                                 </div>
                             </article>
                             <!-- PROJECT: UI UX Character -->
@@ -877,17 +1211,24 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="ui-ux-character-title">UI UX Character</h3>
-                                    <p class="project-meta">Blender / Unity / Unreal Engine</p>
-                                    <h4>Description</h4>
-                                    <p>A character mesh created to explore emotional development through dialogue choices and how those emotions change character animations.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="ui-ux-character-title">UI UX Character</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/blender.svg" alt="Blender" title="Blender">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <img src="assets/icons/Unreal.svg" alt="Unreal Engine" title="Unreal Engine">
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Character Animation</span>
                                         <span>Emotional Expression</span>
                                         <span>Animation Integration</span>
                                     </div>
+
+                                    <h4>Description</h4>
+                                    <p>A character mesh created to explore emotional development through dialogue choices and how those emotions change character animations.</p>
+
                                 </div>
                             </article>
                             <!-- PROJECT: Silver Koi Kiosk Robot -->
@@ -899,16 +1240,23 @@
                                     </div>
                                 </div>
                                 <div class="project-copy">
-                                    <h3 id="silver-koi-robot-title">Silver Koi Kiosk Robot</h3>
-                                    <p class="project-meta">Blender / Unity / Unreal Engine</p>
-                                    <h4>Description</h4>
-                                    <p>A robotic mesh created to give the Silver Koi collection a greater sense of life and realism.</p>
-
+                                    <div class="project-header">
+                                        <h3 id="silver-koi-robot-title">Silver Koi Kiosk Robot</h3>
+                                        <div class="project-icons">
+                                            <img src="assets/icons/blender.svg" alt="Blender" title="Blender">
+                                            <img src="assets/icons/unity.svg" alt="Unity" title="Unity">
+                                            <img src="assets/icons/Unreal.svg" alt="Unreal Engine" title="Unreal Engine">
+                                        </div>
+                                    </div>
                                     <h4 class="project-skill-heading">Demonstrates</h4>
                                     <div class="skill-tags">
                                         <span>Mechanical Rigging</span>
                                         <span>Character Animation</span>
                                     </div>
+
+                                    <h4>Description</h4>
+                                    <p>A robotic mesh created to give the Silver Koi collection a greater sense of life and realism.</p>
+
                                 </div>
                             </article>
                         </div>
@@ -1000,10 +1348,22 @@
 
             <h3>Game Development</h3>
 
-            <ul class="skills-list">
-                <li>Unity</li>
-                <li>Unreal Engine</li>
-                <li>C#</li>
+            <ul class="technical-icon-grid">
+                <li>
+                    <img src="assets/icons/unity.svg" alt="" loading="lazy">
+                    <span>Unity</span>
+                </li>
+                <li>
+                    <img src="assets/icons/Unreal.svg" alt="" loading="lazy">
+                    <span>Unreal Engine</span>
+                </li>
+                <li>
+                    <img src="assets/icons/C_sharp.png" alt="" loading="lazy">
+                    <span>C#</span>
+                </li>
+            </ul>
+
+            <ul class="skills-list technical-capabilities">
                 <li>Blueprints</li>
             </ul>
 
@@ -1016,9 +1376,18 @@
 
             <h3>3D Modelling &amp; Animation</h3>
 
-            <ul class="skills-list">
-                <li>Blender</li>
-                <li>Autodesk Maya</li>
+            <ul class="technical-icon-grid">
+                <li>
+                    <img src="assets/icons/blender.svg" alt="" loading="lazy">
+                    <span>Blender</span>
+                </li>
+                <li>
+                    <img src="assets/icons/Maya.png" alt="" loading="lazy">
+                    <span>Autodesk Maya</span>
+                </li>
+            </ul>
+
+            <ul class="skills-list technical-capabilities">
                 <li>Rigging &amp; Animation</li>
                 <li>Geometry Nodes</li>
                 <li>Material Creation</li>
@@ -1033,11 +1402,26 @@
 
             <h3>Visual &amp; Interactive Design</h3>
 
-            <ul class="skills-list">
-                <li>Adobe Photoshop</li>
-                <li>Substance Painter</li>
-                <li>Figma</li>
-                <li>Ink</li>
+            <ul class="technical-icon-grid">
+                <li>
+                    <img src="assets/icons/Adobe_Photoshop_CC_icon.svg" alt="" loading="lazy">
+                    <span>Adobe Photoshop</span>
+                </li>
+                <li>
+                    <img src="assets/icons/substancepainter.svg" alt="" loading="lazy">
+                    <span>Substance Painter</span>
+                </li>
+                <li>
+                    <img src="assets/icons/Figma Icon (Full-color).svg" alt="" loading="lazy">
+                    <span>Figma</span>
+                </li>
+                <li>
+                    <img src="assets/icons/inky-icon.png" alt="" loading="lazy">
+                    <span>Ink</span>
+                </li>
+            </ul>
+
+            <ul class="skills-list technical-capabilities">
                 <li>UI &amp; UX Design</li>
             </ul>
 
@@ -1050,13 +1434,31 @@
 
             <h3>Production &amp; Documentation</h3>
 
-            <ul class="skills-list">
-                <li>Jira</li>
-                <li>Confluence</li>
-                <li>GitHub</li>
-                <li>Miro</li>
-                <li>Microsoft Word</li>
-                <li>Microsoft Excel</li>
+            <ul class="technical-icon-grid">
+                <li>
+                    <img src="assets/icons/jira.png" alt="" loading="lazy">
+                    <span>Jira</span>
+                </li>
+                <li>
+                    <img src="assets/icons/confluence.png" alt="" loading="lazy">
+                    <span>Confluence</span>
+                </li>
+                <li>
+                    <img src="assets/icons/github-icon-2.svg" alt="" loading="lazy">
+                    <span>GitHub</span>
+                </li>
+                <li>
+                    <img src="assets/icons/miro.png" alt="" loading="lazy">
+                    <span>Miro</span>
+                </li>
+                <li>
+                    <img src="assets/icons/word.png" alt="" loading="lazy">
+                    <span>Microsoft Word</span>
+                </li>
+                <li>
+                    <img src="assets/icons/Excellogo.svg" alt="" loading="lazy">
+                    <span>Microsoft Excel</span>
+                </li>
             </ul>
 
         </div>
@@ -1163,7 +1565,9 @@
     </div>
 
 </div>
-
+				
+</div>
+			
             <div class="panel-nav" role="group" aria-label="Skills panels"></div>
 
         </section>
